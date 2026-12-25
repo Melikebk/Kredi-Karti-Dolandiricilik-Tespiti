@@ -1,0 +1,6 @@
+veri/*.csv
+onbellek/
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+.streamlit/secrets.toml

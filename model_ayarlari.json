@@ -1,0 +1,12 @@
+{
+  "parametreler": {
+    "max_depth": 5,
+    "learning_rate": 0.03,
+    "n_estimators": 400,
+    "subsample": 0.8,
+    "colsample_bytree": 0.6,
+    "scale_pos_weight": 25
+  },
+  "inceleme": 0.0016920724364108768,
+  "bloke": 0.5
+}
